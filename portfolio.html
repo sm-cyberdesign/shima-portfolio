@@ -2670,6 +2670,13 @@ body.secure-terminal-mode .credential-intro,body.secure-terminal-mode .credentia
 @media(max-width:600px){.hero-sonya-book{max-width:340px;gap:16px}.hero-sonya-book .mascot-svg-wrap{width:min(100%,150px)}.hero-book-cover{width:min(100%,132px)}}
 @media(prefers-reduced-motion:reduce){.hero-book-cover{transition:none}.hero-book-cover:hover{transform:none}}
 </style>
+<style id="compact-hero-spacing">
+#hero{padding-top:clamp(1rem,2vw,1.5rem);padding-bottom:2.5rem}
+#hero .hero-grid{align-items:start;gap:2rem}
+#hero .hero-photo-wrap{padding-top:.35rem;margin-top:0}
+@media(max-width:900px){#hero .hero-grid{gap:1rem}#hero .hero-photo-wrap{padding-top:0;margin:0 auto;gap:.35rem}}
+@media(max-width:600px){#hero{padding-top:.7rem;padding-bottom:1.7rem}#hero .hero-photo-wrap{margin:0 auto .3rem;padding:0}#hero .hero-grid{gap:.9rem}}
+</style>
 </head>
 
 <body>
