@@ -2727,6 +2727,12 @@ body.secure-terminal-mode #hero .hero-p a[href="whos-really-clicking.html"]:focu
 #hero .hero-business-link:focus-visible{outline:2px solid var(--deep);outline-offset:3px}
 body.secure-terminal-mode #hero .hero-business-link:focus-visible{outline-color:#D6FB51}
 </style>
+<style id="secure-mode-white-accent-text">
+/* Change only pink/magenta lettering on dark surfaces. Preserve visual branding and lime indicators. */
+body.secure-terminal-mode :is(h1 em,.nav-logo-sub .design-label,.section-label,.stat-num,.skill-tag strong,.method-step span,.technical-card strong,.project-cat,.insight-tag,.insight-link,.footer-brand span,.metric-card strong,.btn-outline){color:#fff!important}
+body.secure-terminal-mode .practice-list li::before{color:#fff}
+body.secure-terminal-mode :is([style^="color:var(--deep)"],[style^="color:var(--vivid)"],[style*=";color:var(--deep)"],[style*=";color:var(--vivid)"],[style*="; color:var(--deep)"],[style*="; color:var(--vivid)"]){color:#fff!important}
+</style>
 </head>
 
 <body>
