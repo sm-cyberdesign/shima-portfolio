@@ -2721,6 +2721,12 @@ body.secure-terminal-mode #hero .hero-p a[href="whos-really-clicking.html"],
 body.secure-terminal-mode #hero .hero-p a[href="whos-really-clicking.html"] em{color:#D6FB51!important;text-decoration-color:#D6FB51}
 body.secure-terminal-mode #hero .hero-p a[href="whos-really-clicking.html"]:focus-visible{outline:2px solid #D6FB51;outline-offset:3px}
 </style>
+<style id="hero-business-link-style">
+#hero .hero-business-link{text-decoration:none;cursor:pointer;min-height:32px}
+#hero .hero-business-link:hover{text-decoration:underline;text-underline-offset:3px}
+#hero .hero-business-link:focus-visible{outline:2px solid var(--deep);outline-offset:3px}
+body.secure-terminal-mode #hero .hero-business-link:focus-visible{outline-color:#D6FB51}
+</style>
 </head>
 
 <body>
@@ -2736,7 +2742,7 @@ body.secure-terminal-mode #hero .hero-p a[href="whos-really-clicking.html"]:focu
     <a href="#credentials" onclick="closeMob()">Credentials</a>
     <a href="https://shimamudakha.design/books.html" onclick="closeMob()">Books</a>
     <a href="#contact" onclick="closeMob()">Contact</a>
-    <a href="https://smcyberdesign.com/" target="_blank" rel="noopener noreferrer" onclick="closeMob()">SM Cyber Design ↗</a>
+
     <span class="resume-availability">Résumé available upon request.</span>
   </div>
 
@@ -2761,7 +2767,7 @@ body.secure-terminal-mode #hero .hero-p a[href="whos-really-clicking.html"]:focu
         <li><a href="#about">About</a></li>
         <li><a href="https://shimamudakha.design/books.html">Books</a></li>
         <li><a href="#contact">Contact</a></li>
-        <li><a class="business-link" href="https://smcyberdesign.com/" target="_blank" rel="noopener noreferrer" aria-label="Visit SM Cyber Design business website">SM Cyber Design ↗</a></li>
+
       </ul>
       <div class="nav-actions">
         <button onclick="toggleSecureMode()" class="btn-primary" id="secToggleBtn" title="Switch to dark hacker theme">
@@ -2779,7 +2785,7 @@ body.secure-terminal-mode #hero .hero-p a[href="whos-really-clicking.html"]:focu
     <div class="container">
       <div class="hero-grid">
         <div>
-          <div class="hero-tag">SM Cyber Design</div>
+          <a class="hero-tag hero-business-link" href="https://smcyberdesign.com/" target="_blank" rel="noopener noreferrer" aria-label="Visit SM Cyber Design (opens in a new tab)">SM Cyber Design <span aria-hidden="true">↗</span></a>
           <h1 id="hero-h1">IT &amp; Cybersecurity<br><em>Secure AI Design</em></h1>
           <p class="hero-p" style="margin-bottom:.65rem"><strong>CompTIA Security+ CE certified · Operations Lead at SM Cyber Design · Published Author</strong></p>
           <p class="hero-p" style="margin-bottom:.8rem">I connect IT support, security operations, and human-centered design. I troubleshoot computers and networks across Windows, Linux, and macOS, and validate defensive controls in my security lab.</p>
