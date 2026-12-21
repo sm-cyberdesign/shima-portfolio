@@ -1,0 +1,38 @@
+/* Shared portfolio theme for secondary pages; homepage keeps its dedicated terminal design. */
+.portfolio-theme-toggle{display:inline-flex;align-items:center;justify-content:center;flex:0 0 44px;min-width:44px;min-height:44px;border:1px solid #667E68;border-radius:50%;background:#DFE9DB;color:#25352a;font:700 20px/1 Arial,sans-serif;cursor:pointer;padding:0}
+.portfolio-theme-toggle:hover{border-color:#304F36}
+.portfolio-theme-toggle:focus-visible{outline:3px solid #92006b;outline-offset:3px}
+.portfolio-secondary .nav-inner{gap:.75rem}
+@media(min-width:801px) and (max-width:1150px){.portfolio-secondary .nav-inner .nav-cta{display:none}.portfolio-secondary .nav-links{gap:.8rem}}
+@media(max-width:800px){.portfolio-secondary .nav-inner{gap:.5rem}.portfolio-secondary .nav-inner .logo{margin-right:auto}.portfolio-secondary .portfolio-theme-toggle{flex:0 0 44px}}
+html[data-portfolio-theme="dark"]{color-scheme:dark}
+html[data-portfolio-theme="dark"] .portfolio-secondary{--paper:#120c14;--ink:#f4f7ef;--muted:#c5cedb;--line:#536057;--border:#536057;background:#120c14;color:#f4f7ef;min-height:100vh}
+html[data-portfolio-theme="dark"]{background:#120c14}
+html[data-portfolio-theme="dark"] .portfolio-secondary :is(nav,.nav-links,.top,footer){background:#1a121d;color:#f4f7ef;border-color:#536057}
+html[data-portfolio-theme="dark"] .portfolio-secondary :is(nav .logo .portfolio-site-name,nav .logo .portfolio-site-name small,nav .nav-links a,nav .menu-btn,footer a,footer p,.eyebrow,.accent,.tag-chip,.subtitle,.back-link,.btn-secondary,.pkg-price,.promo-result,.booking-success,.quote-recap strong,.article-body p,.article-body ul,.article-body ol,.article-body a,.share-btn,.plabel,.tagline,.chip,.steps a,.faq a,.notes a,.card a,.step strong,.product-card .price){color:#fff}
+html[data-portfolio-theme="dark"] .portfolio-secondary :is(.btn-secondary,.share-btn){border-color:#D6FB51}
+html[data-portfolio-theme="dark"] .portfolio-secondary :is(.blog-card,.related-card,.book-card,.book-detail,.package-card,.promo-box,.consultation,.booking-form,.contact-form-panel,.contact-card,.card,.details,.product-card,.stickers,.sticker-tile,.pcard,.chip,.safe,.shop-item,.quote-recap){background:#1a121d;color:#f4f7ef;border-color:#536057}
+html[data-portfolio-theme="dark"] .portfolio-secondary .cover-link{background:#251d28}
+html[data-portfolio-theme="dark"] .portfolio-secondary :is(.tag-chip,.booking-success,.callout,.form-success,.quote-recap){background:#263427;color:#f4f7ef;border-color:#667E68}
+html[data-portfolio-theme="dark"] .portfolio-secondary :is(.form-group input,.form-group textarea,.promo-form input,.promo-code input,select){background:#251d28;color:#fff;border-color:#849386}
+html[data-portfolio-theme="dark"] .portfolio-secondary :is(input,textarea)::placeholder{color:#b8c1bd}
+html[data-portfolio-theme="dark"] .portfolio-secondary :is(.quote-panel,.contact-card,.free){background:#251d28;color:#fff;border-color:#536057}
+html[data-portfolio-theme="dark"] .portfolio-secondary :is(.skip,.quote-panel .btn-primary,.share-btn.copied,.pbtn-free,.cart-toggle,.pkg-num,.consultation-steps span,.icon){background:#D6FB51;color:#17251b}
+html[data-portfolio-theme="dark"] .portfolio-secondary :is(.btn-primary,.form-submit){background:#92006b;color:#fff}
+html[data-portfolio-theme="dark"] .portfolio-secondary :is(.btn-primary,.form-submit):hover{background:#720054;color:#fff}
+html[data-portfolio-theme="dark"] .portfolio-secondary :is(.btn-secondary,.share-btn):hover{background:#304F36;color:#fff}
+html[data-portfolio-theme="dark"] .portfolio-secondary .portfolio-theme-toggle{background:#263427;border-color:#D6FB51;color:#D6FB51}
+html[data-portfolio-theme="dark"] .portfolio-secondary :focus-visible{outline-color:#D6FB51}
+html[data-portfolio-theme="dark"] .portfolio-secondary :is(.pwrap h1,.pwrap h2,.pwrap .faq dt,.pwrap .shop-item){color:#fff}
+html[data-portfolio-theme="dark"] .portfolio-secondary .pwrap{--muted:#c5cedb;--text:#f4f7ef;--border:#536057}
+html[data-portfolio-theme="dark"] .portfolio-secondary .pwrap .eyebrow{color:#17251b;background:#D6FB51}
+html[data-portfolio-theme="dark"] .portfolio-secondary .pwrap .free h2{color:#D6FB51}
+html[data-portfolio-theme="dark"] .portfolio-secondary .sources-home-header{background:#1a121d;border-color:#536057}
+html[data-portfolio-theme="dark"] .portfolio-secondary .sources-home-header :is(.nav-home-link,.sources-home-link){color:#fff}
+html[data-portfolio-theme="dark"] .portfolio-secondary.sources-page :is(h1,h2,p.lead,a){color:#fff}
+html[data-portfolio-theme="dark"] .portfolio-secondary.sources-page .book-links a{border-color:#D6FB51}
+html[data-portfolio-theme="dark"] .portfolio-secondary .sources-home-header nav{background:transparent}
+html:not([data-portfolio-theme="dark"]) .portfolio-secondary.books-sage :is(nav,footer){background:#DFE9DB;color:#25352a;border-color:#667E68}
+html:not([data-portfolio-theme="dark"]) .portfolio-secondary.books-sage :is(nav .nav-links a,nav .logo .portfolio-site-name,nav .logo .portfolio-site-name small,footer a,footer p){color:#25352a}
+html:not([data-portfolio-theme="dark"]) .portfolio-secondary.books-sage :is(footer a,nav .nav-links a):hover{color:#304F36;text-decoration:underline}
+html:not([data-portfolio-theme="dark"]) .portfolio-secondary.books-sage .nav-links.open{background:#DFE9DB}
