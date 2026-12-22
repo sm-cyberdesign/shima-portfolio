@@ -2783,6 +2783,41 @@ body.secure-terminal-mode :is([style^="color:var(--deep)"],[style^="color:var(--
 </style>
   <link rel="stylesheet" href="assets/portfolio-color-mode.css?v=1">
   <script src="assets/portfolio-color-mode.js?v=1"></script>
+<style id="portfolio-lab-agile-disclosures">
+/* Match the service-card dropdowns while preserving each section's layout. */
+#security-practice :is(.practice-grid,.method-grid,.technical-grid),
+#agile-process .ai-example-grid { align-items:start; }
+#agile-process .ai-example-grid { margin-top:1.5rem; }
+#agile-process .agile-detail-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:1rem; margin:1rem 0 1.5rem; }
+:is(#security-practice,#agile-process) details.portfolio-disclosure { display:block; padding:0; min-width:0; }
+:is(#security-practice,#agile-process) .portfolio-disclosure > summary {
+  display:flex; align-items:center; justify-content:space-between; gap:1rem;
+  list-style:none; cursor:pointer; padding:1.3rem 1.6rem; border-radius:inherit;
+}
+:is(#security-practice,#agile-process) .portfolio-disclosure > summary::-webkit-details-marker { display:none; }
+:is(#security-practice,#agile-process) .portfolio-disclosure > summary::after {
+  content:""; flex:0 0 .55rem; height:.55rem; border-right:2px solid currentColor;
+  border-bottom:2px solid currentColor; transform:rotate(45deg);
+}
+:is(#security-practice,#agile-process) .portfolio-disclosure[open] > summary::after { transform:rotate(225deg); }
+:is(#security-practice,#agile-process) .portfolio-disclosure > summary:focus-visible {
+  outline:2px solid currentColor; outline-offset:-4px;
+}
+:is(#security-practice,#agile-process) .portfolio-disclosure > summary :is(h3,strong) { margin:0; min-width:0; overflow-wrap:anywhere; }
+:is(#security-practice,#agile-process) .portfolio-disclosure[open] > summary { padding-bottom:.65rem; }
+:is(#security-practice,#agile-process) .portfolio-disclosure > .disclosure-content { padding:0 1.6rem 1.6rem; }
+#security-practice .practice-card .disclosure-content > .practice-list:first-child { margin-top:0; }
+#security-practice :is(.method-step,.technical-card) > summary { padding:1rem 1.2rem; }
+#security-practice :is(.method-step,.technical-card) > .disclosure-content { padding:0 1.2rem 1.2rem; }
+#security-practice .method-step summary h3 { margin:0; }
+#security-practice .method-step summary h3 > span { display:block; margin-bottom:.35rem; }
+#security-practice .technical-card summary strong { line-height:1.4; }
+#security-practice .technical-card .disclosure-content { color:var(--muted); font-size:.8rem; line-height:1.55; }
+#agile-process .ai-example summary .section-label { display:block; font-family:'DM Sans',sans-serif; font-size:.72rem; line-height:1.5; margin-bottom:.5rem; }
+#agile-process .ai-example .disclosure-content p { color:var(--muted); font-size:.9rem; line-height:1.7; margin:0; }
+body.secure-terminal-mode #security-practice .technical-card.portfolio-disclosure { background:var(--bg); color:var(--text); }
+@media(max-width:800px){#agile-process .agile-detail-grid{grid-template-columns:1fr}}
+</style>
 </head>
 
 <body>
@@ -2922,9 +2957,7 @@ body.secure-terminal-mode :is([style^="color:var(--deep)"],[style^="color:var(--
       <div class="about-content" style="max-width:860px;margin:0 auto;">
         <p class="section-label">About</p>
         <h2 id="about-h2">Meet Shima Mudakha</h2>
-        <p>As Operations Lead – Cybersecurity &amp; Secure Design at SM Cyber Design LLC since October 2025, I provide on-demand IT support to small businesses and design websites and digital products with security in mind from the first user interaction. I maintain a virtualized security lab to test firewall and network configurations.</p>
-        <p>My background in business and digital design led me into defensive cybersecurity. I’m CompTIA Security+ CE certified, hold the Google Cybersecurity Professional Certificate, and completed SANS SEC275 Foundations coursework. I’m a member of the ISC² Tampa Bay Chapter and OWASP.</p>
-        <p>I’m a U.S. citizen. At DoDEA (April 2024–January 2026), I resolved student iPad and computer login issues and helped students use Google Classroom. Previously, I supported school computer and language labs at Fen Bilimleri and set up and maintained office computers, networking, Windows updates, and role-based TeamViewer access at JustGob.</p>
+        <p>I work at the intersection of human-centered design, cybersecurity, and AI. In my book, <em>Who’s Really Clicking?</em>, I introduce Secure AX (Agent Experience), exploring how people retain control when AI agents act on their behalf, where delegated workflows fail, and how trustworthy evidence can establish what actually happened. I am the founder of SM Cyber Design LLC and hold CompTIA Security+ CE certification. My education in design and business, along with my experience in classroom teaching and startup operations, informs my approach to creating secure, human-centered digital experiences.</p>
         <div style="margin-top:1.75rem;display:flex;gap:.75rem;flex-wrap:wrap">
           <span class="resume-availability">Résumé available upon request.</span>
           <a href="https://www.linkedin.com/in/shimamudakha/" target="_blank" rel="noopener noreferrer"
@@ -2991,41 +3024,41 @@ body.secure-terminal-mode :is([style^="color:var(--deep)"],[style^="color:var(--
       <p style="color:var(--muted);font-size:.92rem;max-width:720px;line-height:1.75;">I build and maintain a segmented security lab for ongoing defensive practice, control validation, and client demonstrations. I use it to test configuration changes, analyze network behavior, and document repeatable procedures.</p>
 
       <div class="practice-grid">
-        <article class="practice-card">
-          <h3>Network Defense &amp; Systems Testing</h3>
-          <ul class="practice-list">
+        <details class="practice-card portfolio-disclosure">
+          <summary><h3>Network Defense &amp; Systems Testing</h3></summary>
+          <div class="disclosure-content"><ul class="practice-list">
             <li>Configure OPNsense firewall rules, NAT, and network segmentation, then verify expected traffic paths.</li>
             <li>Operate Pi-hole on a Raspberry Pi 5 for DNS filtering and monitoring. Pi-hole blocked about 20–30% of DNS queries during lab testing.</li>
             <li>Capture and analyze packets with Wireshark and tcpdump, and compare traffic with firewall, DNS, and system logs.</li>
             <li>Run Kali Linux, Ubuntu, and Windows in VMware to practice troubleshooting, log review, service hardening, and certificate validation.</li>
-          </ul>
-        </article>
-        <article class="practice-card">
-          <h3>Evidence-Driven Work</h3>
-          <p>I record what I configured, what I observed, and which follow-up actions the evidence supports.</p>
+          </ul></div>
+        </details>
+        <details class="practice-card portfolio-disclosure">
+          <summary><h3>Evidence-Driven Work</h3></summary>
+          <div class="disclosure-content"><p>I record what I configured, what I observed, and which follow-up actions the evidence supports.</p>
           <ul class="practice-list">
             <li>State the security problem and expected outcome</li>
             <li>Capture relevant logs, traffic, configurations, or screenshots</li>
             <li>Explain findings, limitations, and recommended next actions</li>
             <li>Publish supporting evidence when it is safe to share</li>
-          </ul>
-        </article>
+          </ul></div>
+        </details>
       </div>
 
       <div class="method-grid" aria-label="Cybersecurity investigation method">
-        <article class="method-step"><span>01 / Detect</span><h3>Collect</h3><p>Gather signals and organize repeated noise into a clearer picture.</p></article>
-        <article class="method-step"><span>02 / Prioritize</span><h3>Rank</h3><p>Evaluate severity, evidence, and affected systems to decide what comes first.</p></article>
-        <article class="method-step"><span>03 / Respond</span><h3>Recommend</h3><p>Propose practical containment, remediation, or follow-up actions.</p></article>
-        <article class="method-step"><span>04 / Explain</span><h3>Communicate</h3><p>Translate technical findings for both technical and nontechnical audiences.</p></article>
+        <details class="method-step portfolio-disclosure"><summary><h3><span>01 / Detect</span>Collect</h3></summary><div class="disclosure-content"><p>Gather signals and organize repeated noise into a clearer picture.</p></div></details>
+        <details class="method-step portfolio-disclosure"><summary><h3><span>02 / Prioritize</span>Rank</h3></summary><div class="disclosure-content"><p>Evaluate severity, evidence, and affected systems to decide what comes first.</p></div></details>
+        <details class="method-step portfolio-disclosure"><summary><h3><span>03 / Respond</span>Recommend</h3></summary><div class="disclosure-content"><p>Propose practical containment, remediation, or follow-up actions.</p></div></details>
+        <details class="method-step portfolio-disclosure"><summary><h3><span>04 / Explain</span>Communicate</h3></summary><div class="disclosure-content"><p>Translate technical findings for both technical and nontechnical audiences.</p></div></details>
       </div>
 
       <div class="technical-grid" aria-label="Technical skills">
-        <div class="technical-card"><strong>Security Operations</strong><span>Alert triage, SIEM concepts, log review, and incident investigation</span></div>
-        <div class="technical-card"><strong>Network Security</strong><span>Wireshark, tcpdump, Nmap, OPNsense, ACLs, NAT, and segmentation</span></div>
-        <div class="technical-card"><strong>Systems</strong><span>Linux, Ubuntu Server, Windows, SSH, Apache, syslog, and UFW</span></div>
-        <div class="technical-card"><strong>Vulnerability Management</strong><span>Assessment, risk prioritization, remediation planning, and validation</span></div>
-        <div class="technical-card"><strong>Security Engineering</strong><span>TLS, PKI, certificates, least privilege, and secure configuration</span></div>
-        <div class="technical-card"><strong>Supporting Skills</strong><span>SQL, beginner Python, Figma, technical documentation, and accessible communication</span></div>
+        <details class="technical-card portfolio-disclosure"><summary><strong>Security Operations</strong></summary><div class="disclosure-content">Alert triage, SIEM concepts, log review, and incident investigation</div></details>
+        <details class="technical-card portfolio-disclosure"><summary><strong>Network Security</strong></summary><div class="disclosure-content">Wireshark, tcpdump, Nmap, OPNsense, ACLs, NAT, and segmentation</div></details>
+        <details class="technical-card portfolio-disclosure"><summary><strong>Systems</strong></summary><div class="disclosure-content">Linux, Ubuntu Server, Windows, SSH, Apache, syslog, and UFW</div></details>
+        <details class="technical-card portfolio-disclosure"><summary><strong>Vulnerability Management</strong></summary><div class="disclosure-content">Assessment, risk prioritization, remediation planning, and validation</div></details>
+        <details class="technical-card portfolio-disclosure"><summary><strong>Security Engineering</strong></summary><div class="disclosure-content">TLS, PKI, certificates, least privilege, and secure configuration</div></details>
+        <details class="technical-card portfolio-disclosure"><summary><strong>Supporting Skills</strong></summary><div class="disclosure-content">SQL, beginner Python, Figma, technical documentation, and accessible communication</div></details>
       </div>
     </div>
   </section>
@@ -3453,29 +3486,24 @@ body.secure-terminal-mode :is([style^="color:var(--deep)"],[style^="color:var(--
         <p>I apply Agile principles to my independent projects: break a product idea into manageable pieces, build a useful first version, and refine it through testing and feedback. I connect user needs with security considerations throughout that cycle.</p>
       </div>
       <div class="ai-example-grid">
-        <article class="ai-example">
-          <p class="section-label">01 / Understand &amp; Prioritize</p>
-          <h3>Start with the user and the risk.</h3>
-          <p>I turn the problem into small, actionable requirements and prioritize by user value, effort, and risk. I consider what data a feature needs, who should have access, and what could go wrong before shaping the solution.</p>
-        </article>
-        <article class="ai-example">
-          <p class="section-label">02 / Build &amp; Check</p>
-          <h3>Make progress in small increments.</h3>
-          <p>I prototype a focused flow, review how it works, and refine the next version. Security questions sit alongside usability checks: are permissions appropriate, inputs handled safely, and sensitive information protected?</p>
-        </article>
-        <article class="ai-example">
-          <p class="section-label">03 / Learn &amp; Improve</p>
-          <h3>Let evidence guide the next step.</h3>
-          <p>I use testing, observed friction, and technical findings to revisit priorities. I document limitations and follow-up work so the next iteration improves both the experience and its security.</p>
-        </article>
+        <details class="ai-example portfolio-disclosure">
+          <summary><h3><span class="section-label">01 / Understand &amp; Prioritize</span>Start with the user and the risk.</h3></summary>
+          <div class="disclosure-content"><p>I turn the problem into small, actionable requirements and prioritize by user value, effort, and risk. I consider what data a feature needs, who should have access, and what could go wrong before shaping the solution.</p></div>
+        </details>
+        <details class="ai-example portfolio-disclosure">
+          <summary><h3><span class="section-label">02 / Build &amp; Check</span>Make progress in small increments.</h3></summary>
+          <div class="disclosure-content"><p>I prototype a focused flow, review how it works, and refine the next version. Security questions sit alongside usability checks: are permissions appropriate, inputs handled safely, and sensitive information protected?</p></div>
+        </details>
+        <details class="ai-example portfolio-disclosure">
+          <summary><h3><span class="section-label">03 / Learn &amp; Improve</span>Let evidence guide the next step.</h3></summary>
+          <div class="disclosure-content"><p>I use testing, observed friction, and technical findings to revisit priorities. I document limitations and follow-up work so the next iteration improves both the experience and its security.</p></div>
+        </details>
       </div>
-      <div class="ai-intro" style="margin-top:2rem">
-        <h3>Where security meets product design</h3>
-        <p>FoodWill connects donation coordination with location privacy. The Secure AI Trading Agent combines a research workflow with protected API access and human approval controls. These projects show the kinds of product and security decisions I bring into the same development cycle.</p>
-        <h3>What “done” means to me</h3>
-        <p>A working feature needs more than a polished screen. I look for a clear user flow, relevant security checks, reviewed outputs, and documented limitations before treating an iteration as ready.</p>
-        <a class="btn-outline" href="agile-cybersecurity.html">Read my approach to Agile cybersecurity →</a>
+      <div class="agile-detail-grid">
+        <details class="ai-example portfolio-disclosure"><summary><h3>Where security meets product design</h3></summary><div class="disclosure-content"><p>FoodWill connects donation coordination with location privacy. The Secure AI Trading Agent combines a research workflow with protected API access and human approval controls. These projects show the kinds of product and security decisions I bring into the same development cycle.</p></div></details>
+        <details class="ai-example portfolio-disclosure"><summary><h3>What “done” means to me</h3></summary><div class="disclosure-content"><p>A working feature needs more than a polished screen. I look for a clear user flow, relevant security checks, reviewed outputs, and documented limitations before treating an iteration as ready.</p></div></details>
       </div>
+      <a class="btn-outline" href="agile-cybersecurity.html">Read my approach to Agile cybersecurity →</a>
     </div>
   </section>
 
