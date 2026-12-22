@@ -686,6 +686,60 @@
       line-height: 1.7;
     }
 
+    /* Expand service descriptions only when selected. */
+    #services .practice-grid {
+      align-items: start;
+    }
+
+    #services details.practice-card {
+      padding: 0;
+    }
+
+    #services .practice-card summary {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      list-style: none;
+      padding: 1.3rem 1.6rem;
+      cursor: pointer;
+      border-radius: 18px;
+    }
+
+    #services .practice-card summary::-webkit-details-marker {
+      display: none;
+    }
+
+    #services .practice-card summary h3 {
+      margin: 0;
+    }
+
+    #services .practice-card summary::after {
+      content: "";
+      flex: 0 0 .55rem;
+      height: .55rem;
+      border-right: 2px solid currentColor;
+      border-bottom: 2px solid currentColor;
+      transform: rotate(45deg);
+    }
+
+    #services .practice-card[open] summary::after {
+      transform: rotate(225deg);
+    }
+
+    #services .practice-card summary:focus-visible {
+      outline: 2px solid currentColor;
+      outline-offset: -4px;
+    }
+
+    #services .practice-card[open] summary {
+      padding-bottom: .65rem;
+    }
+
+    #services .practice-card > p {
+      padding: 0 1.6rem 1.6rem;
+    }
+
     .practice-list {
       list-style: none;
       display: grid;
@@ -2912,26 +2966,26 @@ body.secure-terminal-mode :is([style^="color:var(--deep)"],[style^="color:var(--
     <div class="container">
       <h2 id="services-h2">Cybersecurity &amp; Secure Design Services</h2>
       <div class="practice-grid">
-        <article class="practice-card">
-          <h3>On-Demand IT Support</h3>
+        <details class="practice-card">
+          <summary><h3>On-Demand IT Support</h3></summary>
           <p>Get on-demand help setting up computers and networks, installing software and updates, troubleshooting day-to-day issues, and training staff to use their tools.</p>
-        </article>
-        <article class="practice-card">
-          <h3>Defensive Security &amp; Technical Advising</h3>
+        </details>
+        <details class="practice-card">
+          <summary><h3>Defensive Security &amp; Technical Advising</h3></summary>
           <p>Review firewall rules, DNS filtering, logging, and configuration choices. Walk through alert triage and vulnerability prioritization in controlled demonstrations, then document practical hardening and remediation steps.</p>
-        </article>
-        <article class="practice-card">
-          <h3>Secure Design &amp; Development</h3>
+        </details>
+        <details class="practice-card">
+          <summary><h3>Secure Design &amp; Development</h3></summary>
           <p>Build security into websites and apps from the first user interaction. Review sign-in, permissions, forms, and sensitive data flows early to flag common design-level vulnerabilities and make safe actions clear.</p>
-        </article>
-        <article class="practice-card">
-          <h3>Technical Documentation</h3>
+        </details>
+        <details class="practice-card">
+          <summary><h3>Technical Documentation</h3></summary>
           <p>Create runbooks, configuration notes, and remediation guides that capture the evidence, explain the risk, and give teams clear steps to validate changes.</p>
-        </article>
-        <article class="practice-card">
-          <h3>Secure UX &amp; Security Awareness</h3>
+        </details>
+        <details class="practice-card">
+          <summary><h3>Secure UX &amp; Security Awareness</h3></summary>
           <p>Design clear security prompts, workflows, and training materials that help users recognize risks and follow safe procedures.</p>
-        </article>
+        </details>
       </div>
       <a href="#contact" class="btn-outline">Discuss a Project</a>
     </div>
